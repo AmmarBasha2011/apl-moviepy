@@ -1,0 +1,20 @@
+{
+  "name": "moviepy",
+  "package": "moviepy",
+  "version": "1.0.0",
+  "title": "مكتبة moviepy — تحرير الفيديو للغة APL",
+  "description": "تحرير الفيديو. كلمات عربية للغة APL تلف حزمة moviepy.",
+  "entry": "moviepy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "moviepy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "moviepy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-moviepy"
+}
